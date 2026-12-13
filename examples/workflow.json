@@ -1,0 +1,1 @@
+{"tasks":[{"id":"keywords","agent":"extract","text":"Audio agents process speech and audio signals."},{"id":"excerpt","agent":"summarize","text":"Voice agents convert speech to text before producing a response."},{"id":"report","agent":"compose","text":"Research brief","depends_on":["keywords","excerpt"]}]}
